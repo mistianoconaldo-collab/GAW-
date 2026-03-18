@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANTAGE | Modern Essentials</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-zoom:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-white text-zinc-900">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-zinc-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter">VANTAGE</a>
+            
+            <div class="hidden md:flex space-x-10 text-[11px] uppercase tracking-[0.2em] font-bold">
+                <a href="#" class="hover:text-zinc-500 transition">Shop All</a>
+                <a href="#" class="hover:text-zinc-500 transition">Collections</a>
+                <a href="#" class="hover:text-zinc-500 transition">Our Story</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button class="text-xs font-bold uppercase tracking-widest border-b-2 border-transparent hover:border-black transition">Search</button>
+                <div class="relative">
+                    <span class="text-xs font-bold uppercase tracking-widest cursor-pointer">Cart (0)</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1920&q=80" 
+                 class="w-full h-full object-cover" alt="Hero Background">
+            <div class="absolute inset-0 bg-black/10"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-6 w-full">
+            <div class="max-w-xl text-white">
+                <p class="uppercase tracking-[0.4em] text-xs font-bold mb-4">Edition 001 / 2026</p>
+                <h1 class="text-6xl md:text-8xl font-black leading-none mb-8 tracking-tighter">UNFILTERED<br>QUALITY.</h1>
+                <a href="#collection" class="inline-block bg-white text-black px-12 py-5 text-xs font-bold uppercase tracking-[0.2em] hover:bg-zinc-200 transition">
+                    Explore Drops
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main id="collection" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="flex flex-col md:flex-row justify-between items-baseline mb-16">
+            <h2 class="text-4xl font-black tracking-tighter italic">Featured Items</h2>
+            <p class="text-zinc-500 text-sm max-w-xs mt-4">Sustainably sourced, ethically constructed, and designed to last a lifetime.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-y-16 gap-x-8">
+            <div class="group cursor-pointer">
+                <div class="aspect-[3/4] overflow-hidden bg-zinc-100 mb-6">
+                    <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&w=800&q=80" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-bold uppercase text-xs tracking-widest">Minimalist Tote</h3>
+                        <p class="text-zinc-500 text-sm mt-1">$145.00</p>
+                    </div>
+                    <button class="text-[10px] font-bold uppercase border border-zinc-200 px-4 py-2 hover:bg-black hover:text-white transition">Add</button>
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="aspect-[3/4] overflow-hidden bg-zinc-100 mb-6">
+                    <img src="https://images.unsplash.com/photo-1598033129183-c4f50c717658?auto=format&fit=crop&w=800&q=80" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-bold uppercase text-xs tracking-widest">Oversized Linen Shirt</h3>
+                        <p class="text-zinc-500 text-sm mt-1">$88.00</p>
+                    </div>
+                    <button class="text-[10px] font-bold uppercase border border-zinc-200 px-4 py-2 hover:bg-black hover:text-white transition">Add</button>
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="aspect-[3/4] overflow-hidden bg-zinc-100 mb-6">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-1000">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-bold uppercase text-xs tracking-widest">Wool Blend Overcoat</h3>
+                        <p class="text-zinc-500 text-sm mt-1">$320.00</p>
+                    </div>
+                    <button class="text-[10px] font-bold uppercase border border-zinc-200 px-4 py-2 hover:bg-black hover:text-white transition">Add</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-zinc-50 border-t border-zinc-100 py-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <h4 class="text-xl font-black tracking-tighter mb-4 text-black">VANTAGE.</h4>
+                <p class="text-zinc-500 text-sm max-w-sm">We believe in making less, but making it better. Join our journey toward a more conscious wardrobe.</p>
+            </div>
+            <div>
+                <h5 class="text-[10px] font-black uppercase tracking-[0.2em] mb-6">Customer Care</h5>
+                <ul class="text-zinc-500 text-sm space-y-3">
+                    <li><a href="#" class="hover:text-black transition">Size Guide</a></li>
+                    <li><a href="#" class="hover:text-black transition">Returns Policy</a></li>
+                    <li><a href="#" class="hover:text-black transition">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-[10px] font-black uppercase tracking-[0.2em] mb-6">Newsletter</h5>
+                <form class="flex border-b border-zinc-300 pb-2">
+                    <input type="email" placeholder="JOIN THE LIST" class="bg-transparent text-[10px] w-full focus:outline-none">
+                    <button type="submit" class="text-[10px] font-bold">SIGNUP</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
